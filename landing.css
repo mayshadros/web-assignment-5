@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff;
+    color: #2e1065;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 40px;
+    background-color: #faf5ff;
+    border-bottom: 1px solid #d8b4fe;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+  
+}
+
+.nav-links a {
+    color: #581c87;
+    text-decoration: none;
+    font-weight: 500;
+      
+}
+
+.nav-links a:hover {
+    color: #210638;
+}
+
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 40px;
+    background: linear-gradient(135deg, #f3e8ff, #e9d5ff);
+}
+
+
+
+.hero h1 {
+    font-size: 40px;
+    color: #3b0764;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #581c87;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 26px;
+    background-color: #7e22ce;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+     background-color: #ffffff;
+    color: #7e22ce;
+    border: 2px solid #7e22ce;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #7e22ce;
+    border: 2px solid #7e22ce;
+}
+
+.btn-secondary:hover {
+    background-color: #7e22ce;
+    color: #ffffff;
+    
+}
+.features-section {
+    padding: 80px 40px;
+    text-align: center;
+    background-color: #f3e8ff;
+}
+
+.features-section h2 {
+    font-size: 32px;
+    color: #3b0764;
+    margin-bottom: 10px;
+}
+
+.features-section > p {
+    font-size: 16px;
+    color: #581c87;
+    margin-bottom: 45px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background-color: #faf5ff;
+    border: 1px solid #d8b4fe;
+    border-radius: 12px;
+    padding: 30px 24px;
+    text-align: left;
+}
+
+.feature-card .icon {
+    display: inline-block;
+    font-size: 28px;
+    margin-bottom: 14px;
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    color: #4c1d95;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #581c87;
+    line-height: 1.6;
+}
+
+
+.testimonials-section {
+    padding: 80px 40px;
+    text-align: center;
+    background-color: #faf5ff;
+}
+
+.testimonials-section h2 {
+    font-size: 32px;
+    color: #3b0764;
+    margin-bottom: 45px;
+}
+
+.testimonials-row {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background-color: #f3e8ff;
+    border: 1px solid #d8b4fe;
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: left;
+    flex: 1;
+}
+
+.testimonial-card > p {
+    font-size: 15px;
+    color: #581c87;
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.author h4 {
+    font-size: 16px;
+    color: #3b0764;
+}
+
+.author span {
+    font-size: 13px;
+    color: #6b21a8;
+}
+
+
+.footer {
+    background-color: #3b0764;
+    color: #f3e8ff;
+    padding: 50px 40px 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 35px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    color: #e9d5ff;
+    line-height: 1.6;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #e9d5ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #6b21a8;
+    font-size: 13px;
+    color: #d8b4fe;
+}
